@@ -323,25 +323,6 @@
         "iv": "xUrHqIB6fRZwjABv",
         "ct": "WQn4sYCDAmvv0zEKJ2j8rV+kZLc6JEiW6D2Hew1TorDChtfLl1o3kAy84QULSCyaK3c7OFv1eKdQTJBM"
       }
-    },
-    {
-      "id": "u-4ccd0335",
-      "employeeId": "emp-502afef6",
-      "email": "token.check@estatecrm.io",
-      "displayName": "Проверка Токена",
-      "role": "user",
-      "invite": {
-        "salt": "e+iteaNk4EhFHh+fW0Wo7w==",
-        "verifier": "TAcYpJKaBAwgCZNbw0aoa6Df7ws5xqPUVcupLFRfsBA=",
-        "encDataKey": {
-          "v": 1,
-          "alg": "AES-256-GCM",
-          "iv": "MLN4s+Q9SArd0YHS",
-          "ct": "etu0SCu9xBOak2WU/BOwMAJALkwmr4KErwmsyuOVWY1UirdnWSRvo62adCZHbpxEphfHDCfiKTU6GxvX"
-        },
-        "createdAt": "2026-12-16"
-      },
-      "invitedAt": "2026-12-16"
     }
   ],
   "encToken": {
