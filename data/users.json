@@ -154,13 +154,16 @@
       "displayName": "Антон Коржавый",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "salt": "QxRxgL7fzki9wjI5DJZzww==",
-      "verifier": "YuFo4qjo3muxrnPpcRh8f9NhSvF3M4t0jbQXZaDvqhE=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "Hr4X1VPRrqrW1K8h",
-        "ct": "aykzBxhw3RN2PF2JWcMEknxdwB5MWkN2by8QctTIuQN6cWhagUdjRdQas+t7t211f8qSVHDtI0SOxRht"
+      "invite": {
+        "salt": "NBE7eJiNKpL633Chcfv4MA==",
+        "verifier": "D6xGo0KqBz36qLLfa5sgA3AScXBSOrMCqN6TchovhAQ=",
+        "encDataKey": {
+          "v": 1,
+          "alg": "AES-256-GCM",
+          "iv": "dbvZqNWz3VPVGaXK",
+          "ct": "sl6gO0nzyqoM1Y73xymKaZIuicLtqkz17nFRjxBixlr4AqlesMQu/DY2yGabG34sL7HrcSOQ8zURtSi5"
+        },
+        "createdAt": "2026-12-16"
       }
     },
     {
