@@ -116,13 +116,16 @@
       "displayName": "Юрий Вдовченко",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "salt": "UG/8E1fluCZGV6ePR20nBA==",
-      "verifier": "OuIZVYGZiYlzpAanCljkHYePcoKbfP8N6TRlRw/+F0E=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "uhZRUCAueAFcmGFz",
-        "ct": "QUVpRVoPCdwrCTt4gg22CRY9M7A33emqKxcWE1HiJWl0Jgt8q9d66CXb8pt62k1hp3/x8StG6P42qPm9"
+      "invite": {
+        "salt": "5g9zRM9tmxU3u26ecxCZrQ==",
+        "verifier": "FqF9ra/7D07L7V+jlZO0T3uqZYVR61Lzlis9k/FUGcU=",
+        "encDataKey": {
+          "v": 1,
+          "alg": "AES-256-GCM",
+          "iv": "PZs4gsSPvE02vJpy",
+          "ct": "N/zuv//HD0ix+icwo5lAOT5gFOSm9CgSB9lzAsxz76cMp3R/uOd0N9xEWSSxuA2nIFN69h2sVJfVj4eo"
+        },
+        "createdAt": "2026-12-16"
       }
     },
     {
