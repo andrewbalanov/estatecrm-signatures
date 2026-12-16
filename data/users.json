@@ -78,13 +78,16 @@
       "displayName": "Александр Свистунов",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "salt": "RhXkfIVfhWSCnO/RlJeIXg==",
-      "verifier": "GLKWZEYy4lENiYOP9SYz0AJTFBFDvGbk6rLyg9APUIA=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "8s8kmXE2eqN35BQP",
-        "ct": "MzGREMJhUaTd0T7fxdMDImTvYBL7A1LgiKGZU6MV4rAsQmKQf2WJtQARKxpGAAdMWw0usdi/oavpr1rV"
+      "invite": {
+        "salt": "b8SPKRQ7EIjWJTFxt/iX/Q==",
+        "verifier": "A8X8GB8PhH2d/TGGbAkDMBSolfJQq1Ei9kZoMii8JAM=",
+        "encDataKey": {
+          "v": 1,
+          "alg": "AES-256-GCM",
+          "iv": "+o4PZoIyStwRCF6g",
+          "ct": "29qMIULdZ9yIh2QRSWDybP2sjqiek/3nr34J5Wy3yFWTGNjEouyUX04qwSrwnwAX3hEcBtPp47VvxB6m"
+        },
+        "createdAt": "2026-12-16"
       }
     },
     {
