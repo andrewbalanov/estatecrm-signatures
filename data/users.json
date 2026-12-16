@@ -43,13 +43,16 @@
       "displayName": "Андрей Лабынцев",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "salt": "5+sTveUBOwv3nrPzq3rgOA==",
-      "verifier": "+DNk0eP1YEYVwABWVlkDquLpcOihTYCVdnw7rGugUsY=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "cV+DUB+YTs2mqddr",
-        "ct": "7FdtLRNo1OSakke7j5j7Vqdn8t3qNTe/voaaVQH32ZVa0aIUwre0HCaBLkBPzlS7Xpc7bdlOBCOBE9Dq"
+      "invite": {
+        "salt": "Lwpbz7OTna+EGhtgRivBtw==",
+        "verifier": "pArToZuK8hI2V4UnxyMdpMMe78VEFOwVZH5W8ZHSWZ0=",
+        "encDataKey": {
+          "v": 1,
+          "alg": "AES-256-GCM",
+          "iv": "X5ZZa6zDTEKUNDCC",
+          "ct": "0hp4g8VsaIvUdW6DYteI0GCct9qQAaKFEMAARtydsmcs1htt93s1Na3o1EVZOKrWENiMTjFWAxbmQlBK"
+        },
+        "createdAt": "2026-12-16"
       }
     },
     {
