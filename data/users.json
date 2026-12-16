@@ -192,13 +192,16 @@
       "displayName": "Замир Минияров",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "salt": "y8vYrUOzL3K7vh6max+8JA==",
-      "verifier": "wbonGH2trUmsSd84FGZNn9ctoYkfA88BwXq7/2wRq6M=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "7RTum5YRHr8UOtQE",
-        "ct": "J25O4D+/4fvAFjzu5/RCAEObHd5pLbTQoXalPsSSxlbV+paT0ltF9PvgIk1aaFq+3PFrMCm++QD9Efit"
+      "invite": {
+        "salt": "D7vFZTIN2d9WyYSAAepEHQ==",
+        "verifier": "cVwMpvDKFOBLDiDok+y2M2z3CJni+fKS9UpwGbdVTPU=",
+        "encDataKey": {
+          "v": 1,
+          "alg": "AES-256-GCM",
+          "iv": "+vQXQ2WvDO88Cca2",
+          "ct": "rwnjapE+yp/cENvRxnKXtXEFPw1UCjqcZi1RDaKhIK8iZHtzawUPn1KeJDlQ6zdh5ZdZGzI88wEw1rQV"
+        },
+        "createdAt": "2026-12-16"
       }
     },
     {
