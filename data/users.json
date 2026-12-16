@@ -245,22 +245,6 @@
       }
     },
     {
-      "id": "u-1a5e1bd0",
-      "employeeId": "emp-3f66305b",
-      "email": "m.tazyukov@trace-it.ru",
-      "displayName": "Марат Тазюков",
-      "role": "user",
-      "invitedAt": "2026-07-20",
-      "salt": "e+bxqT7eK6tWi/GYXuT/Sg==",
-      "verifier": "Ygwsh65IQm/yQIhkB+gHdDukAYk5hsFmwugBjbQQkHg=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "uSxN2y9p4Mxwa1nR",
-        "ct": "hbb7yYKbcDlCt0TTJ3qd1hmQlYp1FxrUunDJDXI78i4+9vOo1em6c7IUIs5L8HBzWPUvFQ7AHS6OdSoc"
-      }
-    },
-    {
       "id": "u-a4781e93",
       "employeeId": "emp-d1cb4555",
       "email": "d.gorashuk@trace-it.ru",
