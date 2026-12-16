@@ -165,22 +165,6 @@
       }
     },
     {
-      "id": "u-28ecddbc",
-      "employeeId": "emp-9242c577",
-      "email": "o.rastorgueva@trace-it.ru",
-      "displayName": "Ольга Расторгуева",
-      "role": "user",
-      "invitedAt": "2026-07-20",
-      "salt": "7uvRi8maTt1z2ignOoPAQA==",
-      "verifier": "7S+coLiWzVQ9/nHUWIX4nyRK7dBgd9qHnjezrb6VOkM=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "VGkZvyhyEfM7jB+u",
-        "ct": "LSYgXXr0ZAaAJUsM8RCg7YQp8v7N+8am1fUetMXkchYcNeq7OJEdt4Ps7agXg8bHbsucPDBKqmAxNIOE"
-      }
-    },
-    {
       "id": "u-306051f3",
       "employeeId": "emp-02d637b9",
       "email": "z.miniyarov@trace-it.ru",
