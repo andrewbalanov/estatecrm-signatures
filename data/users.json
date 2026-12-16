@@ -117,22 +117,6 @@
       }
     },
     {
-      "id": "u-5c8eea84",
-      "employeeId": "emp-d53470ad",
-      "email": "d.korobeynikova@trace-it.ru",
-      "displayName": "Диана Коробейникова",
-      "role": "user",
-      "invitedAt": "2026-07-20",
-      "salt": "GsLjOEGYsjX0mkgz1DAt3w==",
-      "verifier": "kXFN3YAqEuC2xxkmZ9vMzE7zprxtQkFOqHZrPYwr+a4=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "rU5RtbivUZ5Vsnbz",
-        "ct": "zZwIVjvYyVN9kXA4T3mo73bLjHYmfuuezhay3RR9bzB9UfaR1fwSN4WVtyOefzrrfF6BsVJVdG7B7UNs"
-      }
-    },
-    {
       "id": "u-f57053d4",
       "employeeId": "emp-82380936",
       "email": "n.busheva@trace-it.ru",
