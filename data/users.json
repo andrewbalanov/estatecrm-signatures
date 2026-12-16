@@ -129,13 +129,16 @@
       "displayName": "Ангелина Черных",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "salt": "w+h0FB0CoDV1Kpf2QaXBug==",
-      "verifier": "4j+yDaR4AyQRx45SZWXVzjHmHoeuJ9ZHbnXF4ICxIxI=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "i2Zxj9iUZpYRJsQ8",
-        "ct": "A6KqaAcaadx6v5OQi3JHh+DY2PRB/dBnFhbarRM9McIVaKn/NAU6A/loiopDk8kHeZe+f7S1Pi7Dko42"
+      "invite": {
+        "salt": "jcxkCvt+McRX7YEG+0aZAQ==",
+        "verifier": "u8D/BohOyFe/g1o5WfG0+MNE+OS5SiuhAiNn+sGSSUw=",
+        "encDataKey": {
+          "v": 1,
+          "alg": "AES-256-GCM",
+          "iv": "B/Sk9ylz14L32nld",
+          "ct": "xKgjkkAe6vNb6U4EQWAHSdvkFSw5nYV7bobDOqv3ldm2cMxY2xjoCmGAmjwDB+FWbdt8KG0YZHfb3Q/h"
+        },
+        "createdAt": "2026-12-16"
       }
     },
     {
