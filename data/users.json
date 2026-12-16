@@ -59,13 +59,16 @@
       "displayName": "Глеб Цыганков",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "salt": "kxTsLS9Taodj8zDerpCxLw==",
-      "verifier": "SeTIx2rcogSUFIlcKRRkiNN6gMn6o9+6L6nOzD5fgf4=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "c4qSTM8uhrslwVts",
-        "ct": "z5s0QXoN7s0IeV6iyfpUhTtERnIZgcpwx9QghX+cIiQyJ/x6mV64Kg4lRIywBRov7y8p8OyJx5hxctpE"
+      "invite": {
+        "salt": "Z9n/WL44dlJBwhVxPDizbw==",
+        "verifier": "kDmI0d/4p3kMp+y98vHrnRn6jYcgpCuvTHi2ALM67uE=",
+        "encDataKey": {
+          "v": 1,
+          "alg": "AES-256-GCM",
+          "iv": "+ip+dMDYDH8/QT68",
+          "ct": "ovnX5iZhoIKjlLjcMukAQbrm3VJTG52uJqrmywNwevaWC889N2jXZ1ckhg/SVtZCiBy6BY18/lvi27YQ"
+        },
+        "createdAt": "2026-12-16"
       }
     },
     {
