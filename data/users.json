@@ -117,22 +117,6 @@
       }
     },
     {
-      "id": "u-f57053d4",
-      "employeeId": "emp-82380936",
-      "email": "n.busheva@trace-it.ru",
-      "displayName": "Наталья Бушева",
-      "role": "user",
-      "invitedAt": "2026-07-20",
-      "salt": "6fWH167IRkAM1fP+tqfn0A==",
-      "verifier": "afObtNy19Hp56afl7bPBy8ETiB43EsHpsHhU/MpDETE=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "dHLONtWiKw7/jkV9",
-        "ct": "2PNIk9b5mQctFejLAs7+QLPArpFFJMHwzlR8Z5xwGnwYIPSCgvpscpLTIVSXkbtYEN2yko85upg9JZJE"
-      }
-    },
-    {
       "id": "u-e61ad847",
       "employeeId": "emp-7f6dc4ac",
       "email": "a.chernyh@trace-it.ru",
