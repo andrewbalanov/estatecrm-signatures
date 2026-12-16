@@ -245,22 +245,6 @@
       }
     },
     {
-      "id": "u-186828ac",
-      "employeeId": "emp-33604d70",
-      "email": "m.ryabkov@trace-it.ru",
-      "displayName": "Максим Рябков",
-      "role": "user",
-      "invitedAt": "2026-07-20",
-      "salt": "H/K3xpivnYzYTs2z4RChGw==",
-      "verifier": "lKjhE7sONbjKFJEXN1syfkqChf9qgXXjRRdJuf12N/A=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "CO1kdzAsYnK4qYTt",
-        "ct": "1nDCSojJmnjwcUMXgK0a7nKV7X2YCBP+Ujw45+8/0nM2ErmWelTXOfNkL8DemxKjEIugOvitWs8Hm7BU"
-      }
-    },
-    {
       "id": "u-1a5e1bd0",
       "employeeId": "emp-3f66305b",
       "email": "m.tazyukov@trace-it.ru",
