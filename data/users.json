@@ -173,13 +173,16 @@
       "displayName": "Семен Хоменко",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "salt": "RJdhgOfZUVTazqD17IkTpQ==",
-      "verifier": "vRJqBlp9Kn5MeWAb4C66GVgN06Xo7jfkYJu2V9OhuHk=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "p0orSahAevuCDLI3",
-        "ct": "Bx3mBLc6IHBdsGmkwfD7/V46jVFkunYD+BtMcbXX+bWXSnhUYennsThbjDc62+BlBIo+Jh9eU6u9A1ZB"
+      "invite": {
+        "salt": "nPezNM4liZiVJJuZ+kSszg==",
+        "verifier": "/vkwgm7KHRD9jy4Pl4VBpIN/1H486RHbFqtCyTQBA70=",
+        "encDataKey": {
+          "v": 1,
+          "alg": "AES-256-GCM",
+          "iv": "8crzRolMKk9U8QkF",
+          "ct": "A8Syiu0c/20Sxf+Cg+NE2h/4xkNhyV5BFgt2aSMGL1fKA3aVqVI96ALFoDvtgxBz1sCbqZifh3WeX6Wx"
+        },
+        "createdAt": "2026-12-16"
       }
     },
     {
