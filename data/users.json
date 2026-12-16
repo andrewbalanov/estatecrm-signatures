@@ -27,13 +27,16 @@
       "displayName": "Лина Морозова",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "salt": "0IhIPyuI/dQPXHncw83LGw==",
-      "verifier": "ObHWMyEoK7PCEE9r1Iz3I2jBqmARgj56Xv0SdQCqonk=",
-      "encDataKey": {
-        "v": 1,
-        "alg": "AES-256-GCM",
-        "iv": "UScUQMr5h1d3Kf8X",
-        "ct": "XKFDJ4cZ4HlTLc9j6OztxswfcMTK6lWV18oSi5yclhla1J5uHhmNRdj5boEbru5FpLeARCHaVYCWUpoR"
+      "invite": {
+        "salt": "3wcbHJ3JUgvhWp9lChRmSQ==",
+        "verifier": "lR8AkTb+FFZ7iOPjznH7Wbmy+TpJb/bQA7LDoAuXbgg=",
+        "encDataKey": {
+          "v": 1,
+          "alg": "AES-256-GCM",
+          "iv": "v94wT7a3R7WwSQ1u",
+          "ct": "taXQgOJdt75zXF36eZjBE5alH6qeiBWgiW8ZU65enRJQAv0RQDuTe/DgsnVUDuixtXZlQIqYxg8x5+mS"
+        },
+        "createdAt": "2026-12-16"
       }
     },
     {
