@@ -10,7 +10,7 @@ import { BASE_URL } from './config.js?v=20';
 import * as cr from './crypto.js?v=20';
 import { GitHubStore, DevStore, ReadOnlyStore } from './github.js?v=20';
 import {
-  NETWORKS, EMPLOYEE_FIELDS, renderSignature, renderPlainText, fullHtmlDocument,
+  NETWORKS, EMPLOYEE_FIELDS, renderSignature, renderPlainText, fullHtmlDocument, isFixedDesign,
   missingRequired, defaultTemplateConfig, escapeHtml,
 } from './templates.js?v=20';
 import { MAIL_CLIENTS, copyRichHtml, copyPlainText, downloadFile } from './clients.js?v=20';
@@ -1057,13 +1057,15 @@ function renderTemplatesTab() {
       <p class="muted small-text">Используют: ${usedBy} сотр. ·
         Обязательные поля: ${reqLabels.length ? reqLabels.join(', ') : 'нет'}</p>
       <div class="tpl-preview"><iframe></iframe></div>
-      <h4>Соцсети в подписи</h4>
-      <div class="socials-grid"></div>
-      <div class="row gap">
+      <h4 class="tpl-socials">Соцсети в подписи</h4>
+      <div class="socials-grid tpl-socials"></div>
+      <div class="row gap tpl-socials">
         <button class="primary tpl-socials-save">Сохранить соцсети</button>
         <span class="per-emp-note">«Личная ссылка» — если у сотрудника указан свой профиль, он подставится вместо общего.</span>
       </div>`;
     card.querySelector('h3').textContent = tpl.name;
+    card.querySelectorAll('.tpl-socials')
+      .forEach((n) => n.classList.toggle('hidden', isFixedDesign(tpl)));
     card.querySelector('iframe').srcdoc =
       `<!doctype html><meta charset="utf-8"><body style="margin:14px;background:#fff;">${sigHtml}</body>`;
     card.querySelector('.tpl-edit').addEventListener('click', () => openTplModal(tpl.id));
@@ -1166,6 +1168,9 @@ function openTplModal(id) {
   $('#t-text').value = cfg.colors?.text || '#212121';
   $('#t-btnEnabled').checked = !!cfg.button?.enabled;
   $('#t-btnUrl').value = cfg.button?.url || '';
+  for (const id of ['#t-accent', '#t-text', '#t-btnEnabled', '#t-btnUrl']) {
+    $(id).disabled = !!tpl && isFixedDesign(tpl);
+  }
   const usedBy = tpl
     ? state.employees.filter((e) => e.signatures.some((s) => s.templateId === tpl.id)).length
     : 0;
@@ -1203,7 +1208,7 @@ function tplFormTemplate() {
   cfg.button = cfg.button || defaultTemplateConfig().button;
   cfg.button.enabled = $('#t-btnEnabled').checked;
   cfg.button.url = $('#t-btnUrl').value.trim();
-  const h = Math.max(20, Math.min(60, parseInt($('#t-logo-height').value, 10) || 32));
+  const h = Math.max(20, Math.min(64, parseInt($('#t-logo-height').value, 10) || 32));
   if (!$('#t-logo-enabled').checked) {
     cfg.logo = null;
   } else if (state.pendingLogo) {
@@ -1309,7 +1314,7 @@ $('#tpl-form').addEventListener('submit', async (e) => {
 
     // Логотип (файл уходит тем же коммитом, что и настройки шаблона)
     const tplFiles = [];
-    const logoHeight = Math.max(20, Math.min(60, parseInt($('#t-logo-height').value, 10) || 32));
+    const logoHeight = Math.max(20, Math.min(64, parseInt($('#t-logo-height').value, 10) || 32));
     if (!$('#t-logo-enabled').checked) {
       cfg.logo = null;
     } else if (state.pendingLogo) {
@@ -1417,14 +1422,14 @@ function createInstaller(root, cfg) {
     <div class="inst-missing warn-box hidden"></div>
     <div class="inst-step">1. Куда устанавливаете подпись?</div>
     <div class="inst-clients"></div>
-    <div class="inst-step">2. Шрифт письма и подписи</div>
-    <div class="inst-fontrow">
+    <div class="inst-step inst-fontstep">2. Шрифт письма и подписи</div>
+    <div class="inst-fontrow inst-fontstep">
       <label>Шрифт <select class="inst-font"></select></label>
       <label>Размер <select class="inst-size"></select></label>
       <span class="inst-badge hidden"></span>
       <button type="button" class="inst-reset secondary small hidden">Вернуть рекомендуемый</button>
     </div>
-    <div class="inst-step">3. Проверьте и скопируйте</div>
+    <div class="inst-step inst-copystep">3. Проверьте и скопируйте</div>
     <div class="row gap sig-toolbar">
       <div class="segmented inst-mode">
         <button type="button" class="seg" data-mode="desktop">Компьютер</button>
@@ -1502,6 +1507,9 @@ function createInstaller(root, cfg) {
       .forEach((b) => b.classList.toggle('active', b.dataset.lang === st.lang));
     const ctx = cfg.context(st.sigIndex, fontOpts(), st.lang);
     const client = MAIL_CLIENTS.find((c) => c.id === st.clientId);
+    const fixed = isFixedDesign(ctx.tpl);
+    root.querySelectorAll('.inst-fontstep').forEach((n) => n.classList.toggle('hidden', fixed));
+    el('.inst-copystep').textContent = `${fixed ? 2 : 3}. Проверьте и скопируйте`;
     el('.inst-title').textContent = `Подпись «${ctx.tpl.name}» · ${ctx.emp.email || ''}`;
     clientsWrap.querySelectorAll('.inst-client')
       .forEach((b) => b.classList.toggle('active', b.dataset.id === st.clientId));

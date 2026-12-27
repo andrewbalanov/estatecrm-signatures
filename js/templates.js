@@ -221,9 +221,74 @@ ${contactsBlock}
 ${button}</table></div>`;
 }
 
+// Фирменный макет 2026: знак компании 64×64 слева, справа имя, должность,
+// телефоны, сайт и email. Шрифт и размеры фиксированы макетом, поэтому opts
+// не используются; фото, соцсети, цвета и кнопка в этом макете не выводятся.
+function brandLines(template, employee) {
+  const cfg = template.config;
+  const phones = [cfg.companyPhone, employee.mobile].filter(Boolean).map(formatPhone);
+  return {
+    fullName: `${employee.firstName} ${employee.lastName}`.trim(),
+    title: [employee.position, cfg.companyName].filter(Boolean).join(', '),
+    phones,
+    site: cfg.website && cfg.website.url
+      ? { url: cfg.website.url, label: cfg.website.label || cfg.website.url } : null,
+    email: employee.email || '',
+  };
+}
+
+function renderBrandCompact(template, employee, baseUrl) {
+  const cfg = template.config;
+  const { fullName, title, phones, site, email } = brandLines(template, employee);
+  const link = (href, text) =>
+    `<a href="${escapeHtml(href)}" style="color:#6f758c;text-decoration:none;white-space:nowrap;">${escapeHtml(text)}</a>`;
+  const row = (html) => (html ? `<div style="color:#6f758c;">${html}</div>` : '');
+
+  const phonesHtml = phones.map((p) => link(telHref(p), p)).join(' &middot; ');
+  const webHtml = [
+    site && link(site.url, site.label),
+    email && link(`mailto:${email}`, email),
+  ].filter(Boolean).join(' &middot; ');
+
+  let logoSrc = cfg.logo && cfg.logo.src ? absUrl(cfg.logo.src, baseUrl) : '';
+  if (logoSrc && cfg.logo.v > 1 && !/^(data:|blob:)/.test(cfg.logo.src)) logoSrc += `?v=${cfg.logo.v}`;
+  const { width: w, height: h } = cfg.logo || {};
+  const logoCell = logoSrc
+    ? `<td width="${w}" valign="middle" style="width:${w}px;padding:0;vertical-align:middle;"><a href="${escapeHtml(cfg.logo.href || '#')}" style="text-decoration:none;"><img src="${escapeHtml(logoSrc)}" width="${w}" height="${h}" alt="${escapeHtml(cfg.logo.alt)}" style="display:block;width:${w}px;height:${h}px;border:0;"></a></td>`
+    : '';
+  const greeting = cfg.greeting
+    ? `<div>${escapeHtml(cfg.greeting)}<br>${escapeHtml(fullName)}</div><div style="font-size:16px;line-height:16px;">&nbsp;</div>`
+    : '';
+
+  // Первая строка — пустая: отделяет подпись от текста письма.
+  return '<div>&nbsp;</div>'
+    + `<div style="font-family:Helvetica,Arial,sans-serif;line-height:1.4;"><div>&mdash;</div><div>&nbsp;</div>${greeting}`
+    + `<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tbody><tr>${logoCell}`
+    + `<td valign="middle" style="padding:0 0 0 ${logoCell ? 14 : 0}px;vertical-align:middle;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;">`
+    + `<div style="font-size:15px;line-height:20px;"><b>${escapeHtml(fullName)}</b></div>`
+    + `${row(escapeHtml(title))}${row(phonesHtml)}${row(webHtml)}</td></tr></tbody></table></div>`;
+}
+
+function plainBrandCompact(template, employee) {
+  const { fullName, title, phones, site, email } = brandLines(template, employee);
+  const greeting = template.config.greeting ? [template.config.greeting, fullName, ''] : [];
+  const card = [
+    fullName, title, phones.join(' · '),
+    [site && site.label, email].filter(Boolean).join(' · '),
+  ].filter(Boolean);
+  return ['', '—', '', ...greeting, ...card, ''].join('\n');
+}
+
 const RENDERERS = {
   'estatecrm-classic': renderEstateCrmClassic,
+  'brand-compact': renderBrandCompact,
 };
+
+// Макет с фиксированным оформлением: выбор шрифта, соцсети, цвета и кнопка
+// на подпись не влияют, интерфейс их не показывает.
+export function isFixedDesign(template) {
+  return template.renderer === 'brand-compact';
+}
 
 export function renderSignature(template, employee, baseUrl, opts) {
   const renderer = RENDERERS[template.renderer];
@@ -233,6 +298,7 @@ export function renderSignature(template, employee, baseUrl, opts) {
 
 // Текстовая версия — попадает в буфер обмена как text/plain (запасной вариант).
 export function renderPlainText(template, employee) {
+  if (template.renderer === 'brand-compact') return plainBrandCompact(template, employee);
   const cfg = template.config;
   const lines = [];
   if (cfg.greeting) lines.push(cfg.greeting, `${employee.firstName} ${employee.lastName}`.trim(), '');

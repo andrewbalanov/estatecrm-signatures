@@ -3,28 +3,27 @@
     {
       "id": "estatecrm-main",
       "name": "EstateCRM",
-      "renderer": "estatecrm-classic",
+      "renderer": "brand-compact",
       "config": {
         "required": [
           "firstName",
           "lastName",
           "position",
-          "email",
-          "photo"
+          "email"
         ],
         "greeting": "С уважением,",
         "companyName": "EstateCRM",
         "logo": {
-          "src": "assets/logo.png",
-          "width": 169,
-          "height": 29,
+          "src": "https://estatecrm.io/assets/mail/estatecrm-logo.png",
+          "width": 64,
+          "height": 64,
           "alt": "EstateCRM",
-          "href": "https://www.estatecrm.io"
+          "href": "https://estatecrm.io/"
         },
-        "companyPhone": "+7 495 019-30-13",
+        "companyPhone": "+7 495 927-49-95",
         "website": {
-          "label": "www.estatecrm.io",
-          "url": "https://www.estatecrm.io"
+          "label": "estatecrm.io",
+          "url": "https://estatecrm.io/"
         },
         "colors": {
           "accent": "#1d325c",
@@ -93,29 +92,27 @@
     {
       "id": "tpl-41b4075b",
       "name": "Trace",
-      "renderer": "estatecrm-classic",
+      "renderer": "brand-compact",
       "config": {
         "required": [
           "firstName",
           "lastName",
           "position",
-          "email",
-          "photo"
+          "email"
         ],
         "greeting": "С уважением,",
         "companyName": "Trace",
         "logo": {
-          "src": "assets/logos/tpl-41b4075b.png",
-          "width": 102,
-          "height": 36,
+          "src": "https://estatecrm.io/assets/mail/trace-logo.png",
+          "width": 64,
+          "height": 64,
           "alt": "Trace",
-          "href": "https://www.trace-it.ru",
-          "v": 1
+          "href": "https://trace-it.ru/"
         },
         "companyPhone": "+7 495 256-22-25",
         "website": {
-          "label": "www.trace-it.ru",
-          "url": "https://www.trace-it.ru"
+          "label": "trace-it.ru",
+          "url": "https://trace-it.ru/"
         },
         "colors": {
           "accent": "#1d325c",
