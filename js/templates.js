@@ -237,12 +237,18 @@ function brandLines(template, employee) {
   };
 }
 
+// Размеры заданы явно у каждой строки: без этого почтовая программа подставляет
+// свой, и приветствие расходится с контактами. 12pt — стандарт Outlook.
+const BRAND_FONT = 'font-family:Helvetica,Arial,sans-serif;';
+const BRAND_TEXT = `${BRAND_FONT}font-size:12pt;line-height:17pt;`;
+const BRAND_NAME = `${BRAND_FONT}font-size:14pt;line-height:19pt;`;
+
 function renderBrandCompact(template, employee, baseUrl) {
   const cfg = template.config;
   const { fullName, title, phones, site, email } = brandLines(template, employee);
   const link = (href, text) =>
     `<a href="${escapeHtml(href)}" style="color:#6f758c;text-decoration:none;white-space:nowrap;">${escapeHtml(text)}</a>`;
-  const row = (html) => (html ? `<div style="color:#6f758c;">${html}</div>` : '');
+  const row = (html) => (html ? `<div style="${BRAND_TEXT}color:#6f758c;">${html}</div>` : '');
 
   const phonesHtml = phones.map((p) => link(telHref(p), p)).join(' &middot; ');
   const webHtml = [
@@ -257,15 +263,15 @@ function renderBrandCompact(template, employee, baseUrl) {
     ? `<td width="${w}" valign="middle" style="width:${w}px;padding:0;vertical-align:middle;"><a href="${escapeHtml(cfg.logo.href || '#')}" style="text-decoration:none;"><img src="${escapeHtml(logoSrc)}" width="${w}" height="${h}" alt="${escapeHtml(cfg.logo.alt)}" style="display:block;width:${w}px;height:${h}px;border:0;"></a></td>`
     : '';
   const greeting = cfg.greeting
-    ? `<div>${escapeHtml(cfg.greeting)}<br>${escapeHtml(fullName)}</div><div style="font-size:16px;line-height:16px;">&nbsp;</div>`
+    ? `<div style="${BRAND_TEXT}">${escapeHtml(cfg.greeting)}<br>${escapeHtml(fullName)}</div><div style="${BRAND_TEXT}">&nbsp;</div>`
     : '';
 
   // Первая строка — пустая: отделяет подпись от текста письма.
-  return '<div>&nbsp;</div>'
-    + `<div style="font-family:Helvetica,Arial,sans-serif;line-height:1.4;"><div>&mdash;</div><div>&nbsp;</div>${greeting}`
+  return `<div style="${BRAND_TEXT}">&nbsp;</div>`
+    + `<div style="${BRAND_TEXT}"><div style="${BRAND_TEXT}">&mdash;</div><div style="${BRAND_TEXT}">&nbsp;</div>${greeting}`
     + `<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tbody><tr>${logoCell}`
-    + `<td valign="middle" style="padding:0 0 0 ${logoCell ? 14 : 0}px;vertical-align:middle;font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;">`
-    + `<div style="font-size:15px;line-height:20px;"><b>${escapeHtml(fullName)}</b></div>`
+    + `<td valign="middle" style="padding:0 0 0 ${logoCell ? 14 : 0}px;vertical-align:middle;${BRAND_TEXT}">`
+    + `<div style="${BRAND_NAME}"><b>${escapeHtml(fullName)}</b></div>`
     + `${row(escapeHtml(title))}${row(phonesHtml)}${row(webHtml)}</td></tr></tbody></table></div>`;
 }
 

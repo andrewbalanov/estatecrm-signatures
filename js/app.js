@@ -6,14 +6,14 @@
 //   из пароля (PBKDF2). У приглашённого до установки пароля роль конверта играет
 //   invite-токен из персональной ссылки: открыв её, сотрудник сам ставит пароль,
 //   и одноразовый invite-конверт удаляется.
-import { BASE_URL } from './config.js?v=20';
-import * as cr from './crypto.js?v=20';
-import { GitHubStore, DevStore, ReadOnlyStore } from './github.js?v=20';
+import { BASE_URL } from './config.js?v=21';
+import * as cr from './crypto.js?v=21';
+import { GitHubStore, DevStore, ReadOnlyStore } from './github.js?v=21';
 import {
   NETWORKS, EMPLOYEE_FIELDS, renderSignature, renderPlainText, fullHtmlDocument, isFixedDesign,
   missingRequired, defaultTemplateConfig, escapeHtml,
-} from './templates.js?v=20';
-import { MAIL_CLIENTS, copyRichHtml, copyPlainText, downloadFile } from './clients.js?v=20';
+} from './templates.js?v=21';
+import { MAIL_CLIENTS, copyRichHtml, copyPlainText, downloadFile } from './clients.js?v=21';
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => [...document.querySelectorAll(sel)];
@@ -1603,7 +1603,7 @@ const PREVIEW_MAIL_TEXT = `<p style="margin:0 0 12px;">Добрый день!</p
 // lang переключает текст примера письма (для английской версии подписи).
 function previewDoc(sigHtml, mode, senderName, fontOpts, lang) {
   const fam = fontOpts?.fontFamily || 'Arial,Helvetica,sans-serif';
-  const fs = fontOpts?.fontSize || 14;
+  const fs = fontOpts?.fontSize || 16; // 12pt, как в подписи
   const name = escapeHtml(senderName || 'Сотрудник');
   const initials = escapeHtml((senderName || 'С')
     .split(/\s+/).map((w) => w[0] || '').join('').slice(0, 2).toUpperCase());
