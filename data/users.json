@@ -221,16 +221,13 @@
       "displayName": "Дмитрий Горащук",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "invite": {
-        "salt": "jh7EuhAMajPzM9i98EQqcQ==",
-        "verifier": "DAIAWlTlBG5y0zskyIvwl+a0d2YF6/96GF6QCZf+F9k=",
-        "encDataKey": {
-          "v": 1,
-          "alg": "AES-256-GCM",
-          "iv": "sikoVB8HCn7S9HFh",
-          "ct": "X1KyDTG6sh2Lw2zrftgW1zkGV4P9KNIqSxS49csBJQKtWX5BmkE8Yy2mJDf6PlLXrpYbw2wzh0DXnAg/"
-        },
-        "createdAt": "2026-12-16"
+      "salt": "Jn4QBzSDr9XPu6F/yU1Q8w==",
+      "verifier": "Ek3aulMbTtUFcAeBiNXg1C6SPfeQZYJwpVIlt0+oTSc=",
+      "encDataKey": {
+        "v": 1,
+        "alg": "AES-256-GCM",
+        "iv": "8dUN9pjM8cehdpPx",
+        "ct": "4/bpCrEcO7LoApETwqH/S0BPi2kcPZGIPeTv620FfZsyM9P57slqqoopcPdxbHEAltrWGWgu9Or3PiYX"
       }
     },
     {
