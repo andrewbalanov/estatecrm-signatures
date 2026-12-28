@@ -246,16 +246,13 @@
       "displayName": "Александр Оляков",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "invite": {
-        "salt": "3XFdGrkMbJLyxq9hWF3ICA==",
-        "verifier": "B6/YpTznSArrnbSiu0DmWPZS0z83205smerwY2hJihs=",
-        "encDataKey": {
-          "v": 1,
-          "alg": "AES-256-GCM",
-          "iv": "20fmsOBCGYzatmn3",
-          "ct": "bTrmrd64pFXlvlyn2fw0Vny5sSl1vdPCwBBHBFXfPgkPV3w3KJHh7A8V3JJAUQQgm4LKSSG8i1UOlX7K"
-        },
-        "createdAt": "2026-12-16"
+      "salt": "n3fedIJgYpeMLhnoD7siuQ==",
+      "verifier": "ka4UZy5gaWmExWXfZNAl62HdYXo0WS2/+gE1AAwD+wk=",
+      "encDataKey": {
+        "v": 1,
+        "alg": "AES-256-GCM",
+        "iv": "pgvwo1dRqskQEgko",
+        "ct": "RwHtXjKYbK9NncS1v0PxhtP9Z/68spEX/+uayZy0eSX0gp92KlIPxXQNdHW15umhg9Lczc/DxplNBnbH"
       }
     }
   ],
