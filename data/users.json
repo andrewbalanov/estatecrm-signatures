@@ -103,16 +103,13 @@
       "displayName": "Роман Язаджи",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "invite": {
-        "salt": "R9Qlqb2YLEN/W9oECB07Iw==",
-        "verifier": "uR8hdCDTLJCeVTFDghJOF4DgeRBHzEUbvnzA2lpVxWs=",
-        "encDataKey": {
-          "v": 1,
-          "alg": "AES-256-GCM",
-          "iv": "fGqbGNhecAkq8kAA",
-          "ct": "Zxzfsevav2b/n8xxMbeQ+x+QIbRb7XBWtkl6n8d3vHxjG768mPXjQ/+G6+VNI6x/XJR4K7sFWVhxCjtX"
-        },
-        "createdAt": "2026-12-16"
+      "salt": "luzFl+IQkPx4u35dyNNyBw==",
+      "verifier": "4lXPa2GRBvkWtjFLaCLb2TdGPPngayzGh4mBqKfeUBg=",
+      "encDataKey": {
+        "v": 1,
+        "alg": "AES-256-GCM",
+        "iv": "SfkJyyr6Nkxjxx8s",
+        "ct": "uzW99Gu1F6WQ1/sPc0DUNUN4jyB4zg22CrbSgzRCxSs1QOPs/7S2lWv9V5IDCLbwj49y5kNEA4+J5reT"
       }
     },
     {
