@@ -217,16 +217,13 @@
       "displayName": "Владислав Удалов",
       "role": "user",
       "invitedAt": "2026-07-20",
-      "invite": {
-        "salt": "roJS6iKvMeqk3sQeQITnWA==",
-        "verifier": "OWTDYPO1Rp4i6GyIzzLzV6TBXcivPJlwCrrWtm0zRPw=",
-        "encDataKey": {
-          "v": 1,
-          "alg": "AES-256-GCM",
-          "iv": "83ko3Om/lYDsIYEo",
-          "ct": "KIY/DauXPPgifBigj4JJLcERntflJzYeDhex1FwaeFVUYhQ8Pc9wnDoS+d6QSQVKYVeJWNpFG/TePjEW"
-        },
-        "createdAt": "2026-12-16"
+      "salt": "TJX0MtDQldYKZOla2YF/QQ==",
+      "verifier": "KOnpGXOzWNFbiecxL9AJEqDqwP84A8GDFcJXWWzNaxw=",
+      "encDataKey": {
+        "v": 1,
+        "alg": "AES-256-GCM",
+        "iv": "YYhX9CQxb3ntO0lA",
+        "ct": "HJLslAdXIsM+qsuenkSChyBkUxVNgfsecgvTZ2FpXGr2BT+9EyN4R6FOKHWoIIPAdigzf0DOUFlqv24j"
       }
     },
     {
